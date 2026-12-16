@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Horizon
+  m_Shader: {fileID: 4800000, guid: 72d59a12e2883744b84d583a0cdda927, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Earth:
+        m_Texture: {fileID: 2800000, guid: ccd28650c2b2a8646969f3733099efe4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Stars:
+        m_Texture: {fileID: 2800000, guid: fbfc3d4173c70244db7749c2b213ac5e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Size: 3.65
+    m_Colors:
+    - _Direction: {r: 0.63556033, g: 0.14953534, b: -0.75743115, a: 0}
+    - _Sun: {r: -0.8308829, g: 0.24718766, b: -0.4985297, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
