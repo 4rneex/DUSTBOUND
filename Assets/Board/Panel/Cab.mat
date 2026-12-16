@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Cab
+  m_Shader: {fileID: 4800000, guid: 523a47ad606d0334e8eac3a1d181f898, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Labels:
+        m_Texture: {fileID: 2800000, guid: 7160e21d7c8dd7342ac654610fe2536c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 2abc3e77e0e607047be1f9f88ca2a8f2, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Relief:
+        m_Texture: {fileID: 2800000, guid: 07d23997c0d6f0c4d97d35602a67b8eb, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Routes:
+        m_Texture: {fileID: 2800000, guid: 76fb061558e3172439ae0ade8143e261, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Test: 4
+    - _Write: 1
+    m_Colors:
+    - _Choice: {r: 1, g: 1, b: 3, a: 0}
+    - _Port: {r: 814.0834, g: 2217.3118, b: 0, a: 0}
+    - _Pose: {r: -1867.9996, g: 1522.7894, b: 0.85716736, a: -0.515038}
+    - _Sector: {r: -527, g: 1859, b: 3013, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
